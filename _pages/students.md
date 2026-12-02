@@ -60,7 +60,7 @@ redirect_from:
   
 **<span style="color:green;">[2023]</span>**
 
-👨肖斌 (工保-4年制), 研究方向: 深度多模态聚类; <span style="color: #FF9700">【ACM MM2026, COCOA2024】
+👨肖斌 (工保-4年制), 研究方向: 深度多模态聚类; <span style="color: #FF9700">【AAAI2026, ACM MM2026, COCOA2024】, </span><span style="color: #FF0000">【ACM MM杰出论文奖】</span>
 
 ## 在读本科生:
 
