@@ -13,6 +13,10 @@ You can also find more articles on [Google Scholar](https://scholar.google.com/c
 ## Publications (* indicating the corresponding author)
 
 **<span style="color:green;">[2026]</span>**
+- Bin Xiao, Youqing Wang\*, Mengyuan Xin, Tianxiang Zhao, Man Cao, Peiyao Liu, Jinlu Wang, **Jipeng Guo***. "Prompt-Target-driven Adaptive Cross-view Calibration for Deep Multi-view Clustering", _**AAAI**_, 2026. (共同通讯)
+
+- Ye Su, Diego García-Gil, **Jipeng Guo**, Longlong Zhao. "Gradient-Guided Subspace Sampling for Regularized Newton-Style Boosting", _**AAAI**_, 2026.
+
 - Youqing Wang, Yan Pan, Haopeng Yang, Tianxiang Zhao, Yuchen Wang, Mingliang Cui, Xiaoying Jiao, Ling Wang\*, **Jipeng Guo***. "Cross-mode Reconstruction and Diverse Low-rank Embedding Representation Learning for Multi-mode Process Monitoring", _**SCIENCE CHINA Information Sciences**_, 2026. (共同通讯)
 
 - Haopeng Yang, Youqing Wang, Xiang Xu, Weijie Shi, Chenrui Zhang, Peiyao Liu, Jingfang Chen\*, **Jipeng Guo***. "Improving Anchor Prototype Discriminability with Dual-level Alignment for Scalable Multi-view Clustering", _**Signal Processing**_, 2026, 253: 110995. [[PDF]](https://www.sciencedirect.com/science/article/pii/S0165168426005086) (共同通讯)
