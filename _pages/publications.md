@@ -13,15 +13,15 @@ You can also find more articles on [Google Scholar](https://scholar.google.com/c
 ## Publications (* indicating the corresponding author)
 
 **<span style="color:green;">[2026]</span>**
-- Bin Xiao, Youqing Wang\*, Mengyuan Xin, Tianxiang Zhao, Man Cao, Peiyao Liu, Jinlu Wang, **Jipeng Guo***. "Prompt-Target-driven Adaptive Cross-view Calibration for Deep Multi-view Clustering", _**AAAI**_, 2026. (共同通讯) [[Code]](https://github.com/Qingguchat/PTACvC)
+- Bin Xiao, Youqing Wang\*, Mengyuan Xin, Tianxiang Zhao, Man Cao, Peiyao Liu, Jinlu Wang, **Jipeng Guo***. "Prompt-Target-driven Adaptive Cross-view Calibration for Deep Multi-view Clustering", _**AAAI**_, 2026. [[Code]](https://github.com/Qingguchat/PTACvC)
 
 - Ye Su, Diego García-Gil, **Jipeng Guo**, Longlong Zhao. "Gradient-Guided Subspace Sampling for Regularized Newton-Style Boosting", _**AAAI**_, 2026.
 
-- Youqing Wang, Yan Pan, Haopeng Yang, Tianxiang Zhao, Yuchen Wang, Mingliang Cui, Xiaoying Jiao, Ling Wang\*, **Jipeng Guo***. "Cross-mode Reconstruction and Diverse Low-rank Embedding Representation Learning for Multi-mode Process Monitoring", _**SCIENCE CHINA Information Sciences**_, 2026. (共同通讯)
+- Youqing Wang, Yan Pan, Haopeng Yang, Tianxiang Zhao, Yuchen Wang, Mingliang Cui, Xiaoying Jiao, Ling Wang\*, **Jipeng Guo***. "Cross-mode Reconstruction and Diverse Low-rank Embedding Representation Learning for Multi-mode Process Monitoring", _**SCIENCE CHINA Information Sciences**_, 2026.
 
-- Haopeng Yang, Youqing Wang, Xiang Xu, Weijie Shi, Chenrui Zhang, Peiyao Liu, Jingfang Chen\*, **Jipeng Guo***. "Improving Anchor Prototype Discriminability with Dual-level Alignment for Scalable Multi-view Clustering", _**Signal Processing**_, 2026, 253: 110995. [[PDF]](https://www.sciencedirect.com/science/article/pii/S0165168426005086) (共同通讯)
+- Haopeng Yang, Youqing Wang, Xiang Xu, Weijie Shi, Chenrui Zhang, Peiyao Liu, Jingfang Chen\*, **Jipeng Guo***. "Improving Anchor Prototype Discriminability with Dual-level Alignment for Scalable Multi-view Clustering", _**Signal Processing**_, 2026, 253: 110995. [[PDF]](https://www.sciencedirect.com/science/article/pii/S0165168426005086)
 
-- 潘岩†, 杨皓鹏†, 王友清, 徐云龙, 刘腾飞, 李方昱\*, **郭继鹏***. "基于双重保护持续字典学习的多工况过程智能监测方法", _**中国科学*技术科学**_, 2026. [[PDF]](https://www.sciengine.com/SST/doi/10.1360/SST-2026-0209) (共同通讯, †共同一作)
+- 潘岩†, 杨皓鹏†, 王友清, 徐云龙, 刘腾飞, 李方昱\*, **郭继鹏***. "基于双重保护持续字典学习的多工况过程智能监测方法", _**中国科学*技术科学**_, 2026. [[PDF]](https://www.sciengine.com/SST/doi/10.1360/SST-2026-0209) (†共同一作)
 
 - [Jinlu Wang](https://scholar.google.com/citations?user=aNE6kYAAAAAJ&hl=zh-CN), Yanfeng Sun, Tianhang Long, Baocai Yin, **Jipeng Guo***. "Grassmann Manifold Trajectory Representation for Video Domain Adaptation", _**IEEE Transactions on Computational Social Systems**_, 2026, 13(6): 7597-7609. [[PDF]](https://ieeexplore.ieee.org/document/11656240)
 
@@ -43,11 +43,11 @@ You can also find more articles on [Google Scholar](https://scholar.google.com/c
   
 - Jinlu Wang, Yanfeng Sun, Junbin Gao, Shaofan Wang, Qi Zhang, Yachao Yang, Baocai Yin, **Jipeng Guo***. "Hybrid Attention Learning with Pseudo-label Prompted Adaptive Graph Evolution", _**Neural Networks**_, 2026, 202: 109025. (通讯) [[PDF]](https://www.sciencedirect.com/science/article/pii/S0893608026004855)
 
-- [Yachao Yang](https://scholar.google.com/citations?user=Rlgeaq4AAAAJ&hl=zh-CN), Yanfeng Sun\*, **Jipeng Guo***, Shaofan Wang, Jinlu Wang, Junbin Gao, Fujiao Fu, Baocai Yin. "Attribute-Topology Cross-Frequency Aligned Graph Neural Networks for Homophilic and Heterophilic Graphs", _**IEEE Transactions on Neural Networks and Learning Systems**_, 2026, 37(10): 5179-5192. [[PDF]](https://ieeexplore.ieee.org/document/11479909) (共同通讯)
+- [Yachao Yang](https://scholar.google.com/citations?user=Rlgeaq4AAAAJ&hl=zh-CN), Yanfeng Sun\*, **Jipeng Guo***, Shaofan Wang, Jinlu Wang, Junbin Gao, Fujiao Fu, Baocai Yin. "Attribute-Topology Cross-Frequency Aligned Graph Neural Networks for Homophilic and Heterophilic Graphs", _**IEEE Transactions on Neural Networks and Learning Systems**_, 2026, 37(10): 5179-5192. [[PDF]](https://ieeexplore.ieee.org/document/11479909)
 
 - Yi Liu (本科生), Tianruo Liu, Tianxiang Zhao, Weijie Shi, **Jipeng Guo***, Feiyao Yu. "From Local to Global: Leveraging Graph Transformer and Graph Convolutional Networks for Heterophilic Graphs", _**IJCNN**_, 2026. [[Code]](https://github.com/Liu-yi-ian/GCNormer)
 
-- Tianyou Yu† (本科生), Kailin Zhang† (本科生), Jianlin Zheng† (本科生), Tianruo Liu, Tianxiang Zhao\*, Haopeng Yang, **Jipeng Guo***. "Multi-order Filter Fusion and Triple Contrastive Learning for Attribute Graph Clustering", _**IJCNN**_, 2026. (共同通讯, †共同一作) [[Code]](https://github.com/Liu-yi-ian/GCNormer)
+- Tianyou Yu† (本科生), Kailin Zhang† (本科生), Jianlin Zheng† (本科生), Tianruo Liu, Tianxiang Zhao\*, Haopeng Yang, **Jipeng Guo***. "Multi-order Filter Fusion and Triple Contrastive Learning for Attribute Graph Clustering", _**IJCNN**_, 2026. (†共同一作) [[Code]](https://github.com/Liu-yi-ian/GCNormer)
   
 - **Jipeng Guo**, Xiang Xu, Yu Cao, Man Cao, Mengyuan Xin, Tianxiang Zhao, Ye Su, Junbin Gao, Mingliang Cui, Youqing Wang*. "Anchor-to-Graph Structural Co-regularization for Scalable Multi-View Clustering", _**Pattern Recognition**_, 2026, 177: 113378. [[PDF]](https://www.sciencedirect.com/science/article/pii/S0031320326003432) [[Code]](https://github.com/XX106222/AGSCR-MVC)
 
