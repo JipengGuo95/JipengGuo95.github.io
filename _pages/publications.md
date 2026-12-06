@@ -23,7 +23,7 @@ You can also find more articles on [Google Scholar](https://scholar.google.com/c
 
 - 潘岩†, 杨皓鹏†, 王友清, 徐云龙, 刘腾飞, 李方昱\*, **郭继鹏***. "基于双重保护持续字典学习的多工况过程智能监测方法", _**中国科学*技术科学**_, 2026. [[PDF]](https://www.sciengine.com/SST/doi/10.1360/SST-2026-0209) (共同通讯, †共同一作)
 
-- [Jinlu Wang](https://scholar.google.com/citations?user=aNE6kYAAAAAJ&hl=zh-CN), Yanfeng Sun, Tianhang Long, Baocai Yin, **Jipeng Guo***. "Grassmann Manifold Trajectory Representation for Video Domain Adaptation", _**IEEE Transactions on Computational Social Systems**_, 2026. [[PDF]](https://ieeexplore.ieee.org/document/11656240)
+- [Jinlu Wang](https://scholar.google.com/citations?user=aNE6kYAAAAAJ&hl=zh-CN), Yanfeng Sun, Tianhang Long, Baocai Yin, **Jipeng Guo***. "Grassmann Manifold Trajectory Representation for Video Domain Adaptation", _**IEEE Transactions on Computational Social Systems**_, 2026, 13(6): 7597-7609. [[PDF]](https://ieeexplore.ieee.org/document/11656240)
 
 - Youqing Wang, Bin Xiao, Mengyuan Xin, Man Cao, Tianxiang Zhao, Ye Su, Mingliang Cui, Tengfei Liu, **Jipeng Guo***. "Global-and-Local Mixture-of-Experts with Dual-level Contrastive Learning for Deep Multi-view Clustering", _**ACM MM**_, 2026, 10979-10988. [[PDF]](https://dl.acm.org/doi/abs/10.1145/3767308.3835037) [[Poster]](http://JipengGuo95.github.io/files/GLCMoE_Poster.png) [[Code]](https://github.com/Qingguchat/GLCMoE)  
 
