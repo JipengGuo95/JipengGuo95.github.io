@@ -21,6 +21,8 @@ I received my PH.D degree (Control Science and Engineering) with **多模态认�
 - Industrial Big Data Analysis and Fault Diagnosis
 
 # 🔥 <i><span style="color:red;">News</span></i>
+* **<span style="color:green;">[Congratulation:]</span>** I'm serving as the Area Chair of [[ACM MM'27]](https://2027.acmmm.org/). (Dec 2026)
+  
 * **<span style="color:red;">[Paper:]</span>** Our paper "Prompt-Target-driven Adaptive Cross-view Calibration for Deep Multi-view Clustering" is now accepted in _**AAAI**_. (Dec 2026)
 
 * **<span style="color:red;">[Paper:]</span>** Our paper "Gradient-Guided Subspace Sampling for Regularized Newton-Style Boosting" is now accepted in _**AAAI**_. (Dec 2026)
