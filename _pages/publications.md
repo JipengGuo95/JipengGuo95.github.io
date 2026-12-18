@@ -13,6 +13,9 @@ You can also find more articles on [Google Scholar](https://scholar.google.com/c
 ## Publications (* indicating the corresponding author)
 
 **<span style="color:green;">[2026]</span>**
+
+- Zhe Chen, Kaisen Hu, Hui Li, **Jipeng Guo**, Tianyang Xu, Xiaojun Wu. "Hierarchical Residual Guidance for Multi-View Clustering", _**ICLR**_, 2026. 
+
 - Bin Xiao, Youqing Wang\*, Mengyuan Xin, Tianxiang Zhao, Man Cao, Peiyao Liu, Jinlu Wang, **Jipeng Guo***. "Prompt-Target-driven Adaptive Cross-view Calibration for Deep Multi-view Clustering", _**AAAI**_, 2026. [[Code]](https://github.com/Qingguchat/PTACvC)
 
 - Ye Su, Diego García-Gil, **Jipeng Guo**, Longlong Zhao. "Gradient-Guided Subspace Sampling for Regularized Newton-Style Boosting", _**AAAI**_, 2026.
