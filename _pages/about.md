@@ -23,7 +23,7 @@ I received my PH.D degree (Control Science and Engineering) with **多模态认�
 # 🔥 <i><span style="color:red;">News</span></i>
 * **<span style="color:green;">[🏆Congratulation:]</span>** "第八届国际青年人工智能大赛北京赛区" 荣获**一等奖**1项、**二等奖**2项. (Dec 2026)
 
-* **<span style="color:red;">[Paper:]</span>** Our paper "Hierarchical Residual Guidance for Multi-View Clustering" is now accepted in _**ICLR**_. (Dec 2026)
+* **<span style="color:red;">[Paper:]</span>** Our paper "Hierarchical Residual Guidance for Multi-view Clustering" is now accepted in _**ICLR**_. (Dec 2026)
 
 * **<span style="color:green;">[Congratulation:]</span>** I'm serving as the Area Chair of [[ACM MM'27]](https://2027.acmmm.org/). (Dec 2026)
   
