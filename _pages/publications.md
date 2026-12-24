@@ -16,9 +16,9 @@ You can also find more articles on [Google Scholar](https://scholar.google.com/c
 
 - Zhe Chen, Kaisen Hu, Hui Li, **Jipeng Guo**, Tianyang Xu, Xiaojun Wu. "Hierarchical Residual Guidance for Multi-View Clustering", _**ICLR**_, 2026. 
 
-- Bin Xiao, Youqing Wang\*, Mengyuan Xin, Tianxiang Zhao, Man Cao, Peiyao Liu, Jinlu Wang, **Jipeng Guo***. "Prompt-Target-driven Adaptive Cross-view Calibration for Deep Multi-view Clustering", _**AAAI**_, 2026. [[Code]](https://github.com/Qingguchat/PTACvC)
+- Bin Xiao, Youqing Wang\*, Mengyuan Xin, Tianxiang Zhao, Man Cao, Peiyao Liu, Jinlu Wang, **Jipeng Guo***. "Prompt-Target-driven Adaptive Cross-view Calibration for Deep Multi-view Clustering", _**AAAI**_, 2026. (**Oral**) [[Code]](https://github.com/Qingguchat/PTACvC)
 
-- Ye Su, Diego García-Gil, **Jipeng Guo**, Longlong Zhao. "Gradient-Guided Subspace Sampling for Regularized Newton-Style Boosting", _**AAAI**_, 2026.
+- Ye Su, Diego García-Gil, **Jipeng Guo**, Longlong Zhao. "Gradient-Guided Subspace Sampling for Regularized Newton-Style Boosting", _**AAAI**_, 2026. (**Oral**)
 
 - Youqing Wang, Yan Pan, Haopeng Yang, Tianxiang Zhao, Yuchen Wang, Mingliang Cui, Xiaoying Jiao, Ling Wang\*, **Jipeng Guo***. "Cross-mode Reconstruction and Diverse Low-rank Embedding Representation Learning for Multi-mode Process Monitoring", _**SCIENCE CHINA Information Sciences**_, 2026.
 
