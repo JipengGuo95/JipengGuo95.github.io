@@ -20,7 +20,7 @@ You can also find more articles on [Google Scholar](https://scholar.google.com/c
 
 - Ye Su, Diego García-Gil, **Jipeng Guo**, Longlong Zhao. "Gradient-Guided Subspace Sampling for Regularized Newton-Style Boosting", _**AAAI**_, 2026. (**Oral**)
 
-- Youqing Wang, Yan Pan, Haopeng Yang, Tianxiang Zhao, Yuchen Wang, Mingliang Cui, Xiaoying Jiao, Ling Wang\*, **Jipeng Guo***. "Cross-mode Reconstruction and Diverse Low-rank Embedding Representation Learning for Multi-mode Process Monitoring", _**SCIENCE CHINA Information Sciences**_, 2026.
+- Youqing Wang, Yan Pan, Haopeng Yang, Tianxiang Zhao, Yuchen Wang, Mingliang Cui, Xiaoying Jiao, Ling Wang\*, **Jipeng Guo***. "Cross-mode Reconstruction and Diverse Low-rank Embedding Representation Learning for Multi-mode Process Monitoring", _**SCIENCE CHINA Information Sciences**_, 2026. [[PDF]](https://www.sciengine.com/SCIS/doi/10.1360/s11432-026-5302-0)
 
 - Haopeng Yang, Youqing Wang, Xiang Xu, Weijie Shi, Chenrui Zhang, Peiyao Liu, Jingfang Chen\*, **Jipeng Guo***. "Improving Anchor Prototype Discriminability with Dual-level Alignment for Scalable Multi-view Clustering", _**Signal Processing**_, 2026, 253: 110995. [[PDF]](https://www.sciencedirect.com/science/article/pii/S0165168426005086)
 
