@@ -18,8 +18,10 @@ redirect_from:
 - 无监督图对比表示学习方法及工业应用, 2025 CSIG青年科学家会议-学术服务论坛: 计算机视觉, 青岛. [[Picture]](http://JipengGuo95.github.io/files/CSIG2025.jpg)
 - 炼化企业控制阀监测与智能诊断工业软件, 国家能源集团智慧化工技术论坛, 天津, 2025. [[Picture]](http://JipengGuo95.github.io/files/guojianengyuan.jpg)
 - The 4th IEEE International Conference on Industrial Electronics for Sustainable Energy Systems, **Session Chair**, Beijing, Sep. 22-24, 2025.
+- 第四次《中国科学》技术科学及交叉前沿论坛暨第22次《中国科学》信息科学前沿研讨会, 南京, 2026.
 
 ## Reviewer for Journals
+- IEEE Transactions on Pattern Analysis and Machine Intelligence
 - IEEE Transactions on Industrial Informatics
 - IEEE Transactions on Cybernetics
 - IEEE Transactions on Image Processing
