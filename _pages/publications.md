@@ -12,17 +12,19 @@ You can also find more articles on [Google Scholar](https://scholar.google.com/c
 
 ## Publications (* indicating the corresponding author)
 
+**<span style="color:green;">[2027]</span>**
+
+- Zhe Chen, Kaisen Hu, Hui Li, **Jipeng Guo**, Tianyang Xu, Xiaojun Wu. "Hierarchical Residual Guidance for Multi-View Clustering", _**ICLR**_, 2027. 
+
+- Bin Xiao, Youqing Wang\*, Mengyuan Xin, Tianxiang Zhao, Man Cao, Peiyao Liu, Jinlu Wang, **Jipeng Guo***. "Prompt-Target-driven Adaptive Cross-view Calibration for Deep Multi-view Clustering", _**AAAI**_, 2027. (**Oral**) [[Code]](https://github.com/Qingguchat/PTACvC)
+
+- Ye Su, Diego García-Gil, **Jipeng Guo**, Longlong Zhao. "Gradient-Guided Subspace Sampling for Regularized Newton-Style Boosting", _**AAAI**_, 2027. (**Oral**)
+
+- Haopeng Yang, Youqing Wang, Xiang Xu, Weijie Shi, Chenrui Zhang, Peiyao Liu, Jingfang Chen\*, **Jipeng Guo***. "Improving Anchor Prototype Discriminability with Dual-level Alignment for Scalable Multi-view Clustering", _**Signal Processing**_, 2027, 253: 110995. [[PDF]](https://www.sciencedirect.com/science/article/pii/S0165168426005086)
+
 **<span style="color:green;">[2026]</span>**
 
-- Zhe Chen, Kaisen Hu, Hui Li, **Jipeng Guo**, Tianyang Xu, Xiaojun Wu. "Hierarchical Residual Guidance for Multi-View Clustering", _**ICLR**_, 2026. 
-
-- Bin Xiao, Youqing Wang\*, Mengyuan Xin, Tianxiang Zhao, Man Cao, Peiyao Liu, Jinlu Wang, **Jipeng Guo***. "Prompt-Target-driven Adaptive Cross-view Calibration for Deep Multi-view Clustering", _**AAAI**_, 2026. (**Oral**) [[Code]](https://github.com/Qingguchat/PTACvC)
-
-- Ye Su, Diego García-Gil, **Jipeng Guo**, Longlong Zhao. "Gradient-Guided Subspace Sampling for Regularized Newton-Style Boosting", _**AAAI**_, 2026. (**Oral**)
-
 - Youqing Wang, Yan Pan, Haopeng Yang, Tianxiang Zhao, Yuchen Wang, Mingliang Cui, Xiaoying Jiao, Ling Wang\*, **Jipeng Guo***. "Cross-mode Reconstruction and Diverse Low-rank Embedding Representation Learning for Multi-mode Process Monitoring", _**SCIENCE CHINA Information Sciences**_, 2026. [[PDF]](https://www.sciengine.com/SCIS/doi/10.1360/s11432-026-5302-0)
-
-- Haopeng Yang, Youqing Wang, Xiang Xu, Weijie Shi, Chenrui Zhang, Peiyao Liu, Jingfang Chen\*, **Jipeng Guo***. "Improving Anchor Prototype Discriminability with Dual-level Alignment for Scalable Multi-view Clustering", _**Signal Processing**_, 2026, 253: 110995. [[PDF]](https://www.sciencedirect.com/science/article/pii/S0165168426005086)
 
 - 潘岩†, 杨皓鹏†, 王友清, 徐云龙, 刘腾飞, 李方昱\*, **郭继鹏***. "基于双重保护持续字典学习的多工况过程智能监测方法", _**中国科学*技术科学**_, 2026, 56(12): 2770-2791. [[PDF]](https://www.sciengine.com/SST/doi/10.1360/SST-2026-0209) (†共同一作)
 
